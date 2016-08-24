@@ -1,4 +1,4 @@
-# Command-line flows
+# command-line flows
 
 In this wiki, we'll go through various flows of parsing different types of PDFs.
 
