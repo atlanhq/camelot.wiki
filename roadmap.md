@@ -2,7 +2,7 @@
 
 - [ ] **Finalize metrics for version 0.1**
 * [#29](https://github.com/socialcopsdev/camelot/issues/29)
-* [#37](https://github.com/socialcopsdev/camelot/issues/37)
+* ~~[#37](https://github.com/socialcopsdev/camelot/issues/37)~~
 
 - [ ] **Update docs with API changes**
 * README
