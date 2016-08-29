@@ -29,7 +29,7 @@ For Lattice and Stream (with table bbox specified), something as simple as inclu
 - [ ] PDFs without a tabular (but recurring) structure, Example use case: PDFs like the electoral rolls and national population register. Could implement the Transform-like feature to select specific fields like `TIN` number, `Name` etc which need to be parsed. Data could be divided into rows based on each occurrence of the first selected field. Initially, the user would need to pass examples of the fields through the CLI, but in the future, after the GUI is created, it should be implemented just like in Transform.
 
 - [ ] **Use both Lattice and Stream on hybrid PDFs** [#31](https://github.com/socialcopsdev/camelot/issues/31)<br />
-Look at PDFs like the following and the one mentioned in #31. TBD<br />
+Look at PDFs like the following and the one mentioned in #14. TBD<br />
 ![](http://i.imgur.com/SPhLfQV.png)
 
 - [ ] **Add OCR capability using Tesseract** [#14](https://github.com/socialcopsdev/camelot/issues/14)<br />
