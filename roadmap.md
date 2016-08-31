@@ -1,6 +1,6 @@
 # Roadmap
 
-- [ ] **Finalize metrics and solve issues for `0.1`**
+- [x] **Finalize metrics and solve issues for `0.1`**
 
 - [ ] **Add option to specify table bounding box for Stream** [#32](https://github.com/socialcopsdev/camelot/issues/32)<br />
 Currently, Stream can't differentiate between two tables on a single page. After segregating the text into two or more table areas, Stream should work on both separately. This should be implemented such that a user can choose between this or the `hybrid-contour` approach. This and `hybrid` approach should also work be available to anything which uses OCR in the future.
