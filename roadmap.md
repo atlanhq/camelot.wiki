@@ -5,7 +5,7 @@
 - [ ] **Add option to specify table bounding box for Stream** [#32](https://github.com/socialcopsdev/camelot/issues/32)<br />
 Currently, Stream can't differentiate between two tables on a single page. After segregating the text into two or more table areas, Stream should work on both separately. This should be implemented such that a user can choose between this or the `hybrid-contour` approach. This and `hybrid` approach should also be available to anything which uses OCR in the future.
 
-- [ ] **Improve image generation for Lattice**<br />
+- [ ] **Improve image generation for Lattice**<br /> [#51](https://github.com/socialcopsdev/camelot/issues/51)
 Currently, sometimes due to poor image quality*, extra lines are detected which leads to more/less joints contributing to table building. For dealing with more joints, a filter based on line length can be added. For less joints, a better quality image by tweaking [Wand](http://docs.wand-py.org/en/0.4.3/) parameters, or using heuristics like merging close contours could be done.
 
 - [ ] **Use both Lattice and Stream on hybrid PDFs**
