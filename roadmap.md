@@ -8,11 +8,11 @@ Currently, Stream can't differentiate between two tables on a single page. After
 - [ ] **Improve image generation for Lattice** [#51](https://github.com/socialcopsdev/camelot/issues/51)<br />
 Currently, sometimes due to poor image quality*, extra lines are detected which leads to more/less joints contributing to table building. For dealing with more joints, a filter based on line length can be added. For less joints, a better quality image by tweaking [Wand](http://docs.wand-py.org/en/0.4.3/) parameters, or using heuristics like merging close contours could be done.
 
-- [ ] **Use both Lattice and Stream on hybrid PDFs**
-* [#31](https://github.com/socialcopsdev/camelot/issues/31)
-* [#40](https://github.com/socialcopsdev/camelot/pull/40)
+- [ ] **Make hybrid pipeline** [#31](https://github.com/socialcopsdev/camelot/issues/31)<br />
+The `Lattice` image processing part has been moved to `imgproc`. All the functions in `imgproc` are sequential i.e. their input is the output from the previous function (adaptive_threshold -> find_lines -> find_table_contours -> find table_joints). One case would be passing the output of `find_table_contours` to `Stream`'s `table_area` param. Explore new types of PDFs from the bucket directory and plan how lines (vertical and/or horizontal) can be plugged into `Stream` by tweaking `Stream`'s current implementation or something else.
 
-- [ ] PDFs without a tabular (but recurring) structure, Example use case: PDFs like the electoral rolls and national population register. Could implement the Transform-like feature to select specific fields like `TIN` number, `Name` etc which need to be parsed. Data could be divided into rows based on each occurrence of the first selected field. Initially, the user would need to pass examples of the fields through the CLI, but in the future, after the GUI is created, it should be implemented just like in Transform.
+- [ ] **PDFs with recurring structure** <br />
+Example use case: PDFs like the electoral rolls and national population register. Could implement the Transform-like feature to select specific fields like `TIN` number, `Name` etc which need to be parsed. Data could be divided into rows based on each occurrence of the first selected field. Initially, the user would need to pass examples of the fields through the CLI, but in the future, after the GUI is created, it should be implemented just like in Transform.
 
 - [ ] **Add OCR capability using Tesseract** [#14](https://github.com/socialcopsdev/camelot/issues/14)<br />
 Find a stable Python wrapper for Tesseract. This should easily build on top of Lattice, as it already detects lines, hence OCR could be applied to cells on a table in the image. However, Stream would need `hybrid` or recursive X-Y cut along with something like PDFMiner's LTTextLine generation using margins.
