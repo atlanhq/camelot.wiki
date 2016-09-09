@@ -40,5 +40,5 @@ Find a stable Python wrapper for Tesseract. This should easily build on top of L
 For Lattice and Stream (with table bbox specified), something as simple as including upper/lower two (parameter) lines should be useful. In Stream (without table bbox), every line is included by default.
 
 - [ ] **Add option to append multi-page tables** [#5](https://github.com/socialcopsdev/camelot/issues/5)
-* Refining the stats implemented in the first point should help in automating this process. Either, user could choose one of the possible headers to append tables on continuous pages, or give specify a header which then would be matched with possible headers of tables on continuous pages.
+* Refining the stats implemented in the first point should help in automating this process. Either, user could choose one of the possible headers to append tables on continuous pages, or specify a header which then would be matched with possible headers of tables on continuous pages.
 * The user could choose what happens to each type of <100% non-empty row. (whether it should be merged to the upper row, or the lower one etc)
