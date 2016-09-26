@@ -44,3 +44,5 @@ For Lattice and Stream (with table bbox specified), something as simple as inclu
 
 - [ ] **Implement match_on_string**<br />
 Example use case: PDFs like the electoral rolls and national population register. Implement Transform's `match_on_string`-like feature to select fields like `TIN` number, `Name` etc which need to be parsed. Data could be divided into rows based on each occurrence of the first selected field. Initially, the user would need to pass examples of the fields through the CLI, but in the future, after a GUI is created, it should be implemented just like in Transform.
+
+- [ ] **Add option to modify ToUnicode map** [#64](https://github.com/socialcopsdev/camelot/issues/64)
