@@ -17,7 +17,7 @@ Solve issues tagged with the [Experiment](https://github.com/socialcopsdev/camel
 - [ ] **Make hybrid pipeline** [#31](https://github.com/socialcopsdev/camelot/issues/31)<br />
 The `Lattice` image processing part has been moved to `imgproc`. All the functions in `imgproc` are sequential i.e. their input is the output from the previous function (`adaptive_threshold` -> `find_lines` -> `find_table_contours` -> `find table_joints`). One case would be passing the output of `find_table_contours` to `Stream`'s `table_area` param. Explore new types of PDFs from the bucket directory and plan how lines (vertical and/or horizontal) can be plugged into `Stream` by tweaking `Stream`'s current implementation or something else. It should be designed so that in the future, some other components like `OCR` can be plugged into the hybrid pipeline easily.
 
-- [x] **Added OCR support for image PDFs having grids**<br />
+- [x] **Added OCR support for image PDFs having tables with lines**<br />
 
 ### Week 3 (19-25)
 - [x] **Make User Interface** [#13](https://github.com/socialcopsdev/camelot/issues/13)<br />
