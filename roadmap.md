@@ -20,6 +20,8 @@ The `Lattice` image processing part has been moved to `imgproc`. All the functio
 - ~~[ ] **Implement match_on_string**<br />~~
 ~~Example use case: PDFs like the electoral rolls and national population register. Implement Transform's `match_on_string`-like feature to select fields like `TIN` number, `Name` etc which need to be parsed. Data could be divided into rows based on each occurrence of the first selected field. Initially, the user would need to pass examples of the fields through the CLI, but in the future, after a GUI is created, it should be implemented just like in Transform.~~ Moved to Miscellaneous.
 
+- [x] **Added OCR for image PDFs with grids**<br />
+
 ### Week 3 (19-25)
 - [x] **Make User Interface** [#13](https://github.com/socialcopsdev/camelot/issues/13)<br />
 The initial UI would contain options like ~~batch upload, modify detected contours/lines, display graphs~~ (implemented table selection only).
@@ -34,7 +36,7 @@ The initial UI would contain options like ~~batch upload, modify detected contou
 Build on top of the basic UI. Add sliders to tweak various parameters and show results which will include the score and log to user, filter "good" PDFs in each iteration of this feedback loop. Or do some kind of hyperparameter optimization.
 
 - [ ] **Add OCR capability using Tesseract** [#14](https://github.com/socialcopsdev/camelot/issues/14)<br />
-Find a stable Python wrapper for Tesseract. This should easily build on top of Lattice, as it already detects lines, hence OCR could be applied to cells on a table in the image. However, Stream would need `hybrid` or recursive X-Y cut along with something like PDFMiner's LTTextLine generation using margins.
+~~Find a stable Python wrapper for Tesseract. This should easily build on top of Lattice, as it already detects lines, hence OCR could be applied to cells on a table in the image.~~ However, Stream would need `hybrid` or recursive X-Y cut along with something like PDFMiner's LTTextLine generation using margins.
 
 - [ ] **Preserve table captions/footers** [#2](https://github.com/socialcopsdev/camelot/issues/2)<br />
 For Lattice and Stream (with table bbox specified), something as simple as including upper/lower two (parameter) lines should be useful. In Stream (without table bbox), every line is included by default.
