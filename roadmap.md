@@ -17,7 +17,7 @@ Solve issues tagged with the [Experiment](https://github.com/socialcopsdev/camel
 - [ ] **Make hybrid pipeline** [#31](https://github.com/socialcopsdev/camelot/issues/31)<br />
 The `Lattice` image processing part has been moved to `imgproc`. All the functions in `imgproc` are sequential i.e. their input is the output from the previous function (`adaptive_threshold` -> `find_lines` -> `find_table_contours` -> `find table_joints`). One case would be passing the output of `find_table_contours` to `Stream`'s `table_area` param. Explore new types of PDFs from the bucket directory and plan how lines (vertical and/or horizontal) can be plugged into `Stream` by tweaking `Stream`'s current implementation or something else. It should be designed so that in the future, some other components like `OCR` can be plugged into the hybrid pipeline easily.
 
-- [x] **Added OCR for image PDFs with grids**<br />
+- [x] **Added OCR support for image PDFs having grids**<br />
 
 ### Week 3 (19-25)
 - [x] **Make User Interface** [#13](https://github.com/socialcopsdev/camelot/issues/13)<br />
@@ -33,7 +33,7 @@ The initial UI would contain options like ~~batch upload, modify detected contou
 Build on top of the basic UI. Add sliders to tweak various parameters and show results which will include the score and log to user, filter "good" PDFs in each iteration of this feedback loop. Or do some kind of hyperparameter optimization.
 
 - [ ] **Add OCR capability using Tesseract** [#14](https://github.com/socialcopsdev/camelot/issues/14)<br />
-~~Find a stable Python wrapper for Tesseract. This should easily build on top of Lattice, as it already detects lines, hence OCR could be applied to cells on a table in the image.~~ However, Stream would need `hybrid` or recursive X-Y cut along with something like PDFMiner's LTTextLine generation using margins.
+~~Find a stable Python wrapper for Tesseract. This should easily build on top of Lattice, as it already detects lines, hence OCR could be applied to cells on a table in the image.~~ See **Week 2** checklist. However, Stream would need `hybrid` or recursive X-Y cut along with something like PDFMiner's LTTextLine generation using margins.
 
 - [ ] **Preserve table captions/footers** [#2](https://github.com/socialcopsdev/camelot/issues/2)<br />
 For Lattice and Stream (with table bbox specified), something as simple as including upper/lower two (parameter) lines should be useful. In Stream (without table bbox), every line is included by default.
