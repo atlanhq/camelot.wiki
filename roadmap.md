@@ -17,9 +17,6 @@ Solve issues tagged with the [Experiment](https://github.com/socialcopsdev/camel
 - [ ] **Make hybrid pipeline** [#31](https://github.com/socialcopsdev/camelot/issues/31)<br />
 The `Lattice` image processing part has been moved to `imgproc`. All the functions in `imgproc` are sequential i.e. their input is the output from the previous function (`adaptive_threshold` -> `find_lines` -> `find_table_contours` -> `find table_joints`). One case would be passing the output of `find_table_contours` to `Stream`'s `table_area` param. Explore new types of PDFs from the bucket directory and plan how lines (vertical and/or horizontal) can be plugged into `Stream` by tweaking `Stream`'s current implementation or something else. It should be designed so that in the future, some other components like `OCR` can be plugged into the hybrid pipeline easily.
 
-- ~~[ ] **Implement match_on_string**<br />~~
-~~Example use case: PDFs like the electoral rolls and national population register. Implement Transform's `match_on_string`-like feature to select fields like `TIN` number, `Name` etc which need to be parsed. Data could be divided into rows based on each occurrence of the first selected field. Initially, the user would need to pass examples of the fields through the CLI, but in the future, after a GUI is created, it should be implemented just like in Transform.~~ Moved to Miscellaneous.
-
 - [x] **Added OCR for image PDFs with grids**<br />
 
 ### Week 3 (19-25)
