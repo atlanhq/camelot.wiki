@@ -29,6 +29,7 @@ Solve issues tagged with the [Experiment](https://github.com/socialcopsdev/camel
 The initial UI would contain options like ~~batch upload, modify detected contours/lines, display graphs~~ (implemented table selection only).
 
 ### Week 4 (26-30)
+- [ ] Replace Lattice chars with textlines [#62](https://github.com/socialcopsdev/camelot/issues/62)
 - [x] Add Celery, MongoDB.
 - [ ] Improve UI.
 - [ ] Finish documentation.
