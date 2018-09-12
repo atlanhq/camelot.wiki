@@ -130,7 +130,7 @@
     <td>9.</td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_1/twotables_1.pdf">twotables_1.pdf</a></td>
     <td>There are two tables on a single page.</td>
-    <td>:heavy_check_mark: (almost)<a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_1/twotables_1-table-detection-tabula.png">image</a></td>
+    <td>:heavy_check_mark: (almost) <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_1/twotables_1-table-detection-tabula.png">image</a></td>
     <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_1/twotables_1-table-detection-camelot.png">image</a></td>
     <td>NA</td>
     <td>No</td>
