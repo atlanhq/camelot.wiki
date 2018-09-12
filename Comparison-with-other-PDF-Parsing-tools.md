@@ -1,4 +1,4 @@
-This page of the wiki shows a comparison of outputs with another open-source PDF Table Parsing tool, [Tabula](https://github.com/tabulapdf/tabula).
+# [Tabula](https://github.com/tabulapdf/tabula)
 
 10 PDFs of each type (with and without tables having demarcated lines, which can be parsed with Lattice and Stream methods respectively) were passed through Tabula's web interface and Camelot's command-line interface, and the CSV outputs were pushed to this repo as is. The goal of this page is to show how:
 
