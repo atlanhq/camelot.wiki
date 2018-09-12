@@ -24,15 +24,15 @@
   </tr>
   <tr>
     <td>1.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/agstat/agstat.pdf">agstat.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/agstat/agstat.pdf">agstat.pdf</a></td>
     <td>There are some vertical and spanning headers.</td>
     <td>Lattice</td>
-    <td>:x: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/agstat/agstat-table-detection-tabula.png">image</a></td>
-    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/agstat/agstat-table-detection-camelot.png">image</a></td>
+    <td>:x: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/agstat/agstat-table-detection-tabula.png">image</a></td>
+    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/agstat/agstat-table-detection-camelot.png">image</a></td>
     <td>NA</td>
     <td>No</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/agstat/agstat-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/agstat/agstat-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/agstat/agstat-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/agstat/agstat-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
   </tr>
 </table>
