@@ -1,11 +1,18 @@
+This page of the wiki aims to compare Camelot's parsing output (qualitatively) with other open-source libraries and tools. Chances are that you've already used one of the libraries/tools mentioned below, have had problems with getting the desired parsing output and are here to see if Camelot can parse your PDFs better.
+
+We believe that Camelot works better than other open-source alternatives out there, we try to avoid bias though, and be fair and accurate here, by listing down advantages other tools might have over Camelot. (While also listing down steps with which Camelot makes up for them using one or more of the configuration parameters.)
+
+We would like your help to keep this document up-to-date. If notice any inconsistency, please let us know by [opening an issue](https://github.com/socialcopsdev/camelot/issues/new?title=Inconsistency+on+comparison+page).
+
 # [Tabula](https://github.com/tabulapdf/tabula)
 
-10 PDFs of each type (with and without tables having demarcated lines, which can be parsed with Lattice and Stream methods respectively) were passed through Tabula's web interface and Camelot's command-line interface, and the CSV outputs were pushed to this repo as is. The goal of this page is to show how:
+The naming for parsing methods inside Camelot (i.e. Lattice and Stream) was inspired from Tabula. Lattice is used to parse tables that have demarcated lines between cells, while Stream is used to parse tables that have whitespaces between cells to emulate a table structure.
 
-- Camelot works better than Tabula in all Lattice cases,
-- And even though it cannot detect tables for Stream cases (to be solved in [#102](https://github.com/socialcopsdev/camelot/issues/102)), it still works better than Tabula using the configuration parameters provided.
+We took 10 PDFs of each type (lines, for Lattice and whitespaces between tables cells, for Stream) and passed them through Tabula's web interface and Camelot's command-line interface. The CSV outputs were pushed to this repo as is. We found that Camelot works better than Tabula in all Lattice cases. Tabula does better table detection for Stream cases, but it still fails to give good parsing output, which Camelot solves for with its configuration parameters.
 
-The reasoning behind which output is better is provided in the "Comments" column.
+Note: We have better table detection for Stream cases in the works. [#102](https://github.com/socialcopsdev/camelot/issues/102))
+
+We put a ✔️ in the "Table detected correctly?" column if the table was detected accurately (providing an image of the detected table with it) and ❌ if it was not. The reasoning behind which output is better is provided in the "Comments" column.
 
 ## Lattice
 
