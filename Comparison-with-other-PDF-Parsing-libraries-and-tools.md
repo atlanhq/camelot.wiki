@@ -77,7 +77,7 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_2/background_lines_2-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_2/background_lines_2-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td>Tabula shifts some of the rows left, making the output unusable. Camelot gets the table as is.</td>
+    <td>Tabula shifts some of the data points towards the left. Camelot gets the table as is.</td>
   </tr>
   <tr>
     <td>4.</td>
@@ -90,7 +90,7 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_1/column_span_1-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_1/column_span_1-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td>Camelot gets the header in the correct cells.</td>
+    <td>Tabula moves some headers on the top-right to the left. Camelot gets them in the correct cells.</td>
   </tr>
   <tr>
     <td>5.</td>
@@ -103,7 +103,7 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_2/column_span_2-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_2/column_span_2-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td>Tabula moves some data points to the left, Camelot gets them as they are. (For ex: The number 1728)</td>
+    <td>Tabula shifts some of the data points towards the left. Camelot gets the table as is. (For ex: The number 1728)</td>
   </tr>
   <tr>
     <td>6.</td>
@@ -116,7 +116,7 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/electoral_roll/electoral_roll-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/electoral_roll/electoral_roll-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td>Camelot is able to get some usable text out which can be cleaned using pattern matching. Tabula doesn't.</td>
+    <td>Tabula doesn't give an output. Camelot is able to get all text out, which is usable by cleaning after some patter matching.</td>
   </tr>
   <tr>
     <td>7.</td>
@@ -142,7 +142,7 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/row_span/row_span-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/row_span/row_span-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td>Tabula moves some data points to the left, Camelot assigns them to the right cell. Check out the totals near the bottom-right.</td>
+    <td>Tabula shifts some of the data points towards the left. Camelot gets the table as is. Check out the totals near the bottom-right.</td>
   </tr>
   <tr>
     <td>9.</td>
@@ -235,7 +235,7 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/budget/budget-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/budget/budget-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td>Tabula merges the last two columns into one, Camelot gets it right.</td>
+    <td>Tabula merges the last two columns into one, Camelot gets them correctly.</td>
   </tr>
   <tr>
     <td>4.</td>
@@ -248,7 +248,7 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/district_health/district_health-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/district_health/district_health-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td>Tabula merges all the data columns, making the data unusable. Camelot assigns the data points to the correct cells.</td>
+    <td>Tabula merges all the columns. Camelot assigns the data points to the correct cells.</td>
   </tr>
   <tr>
     <td>5.</td>
@@ -274,7 +274,7 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/m27/m27-data-tabula-0.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/m27/m27-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td>Tabula merges columns again. Camelot uses its "-split" feature along with column separators to cut the text strings at those coordinates and put them in the correct cells.</td>
+    <td>Tabula merges some columns. Camelot uses its "-split" feature along with column separators to cut the text strings at those coordinates and put them in the correct cells.</td>
   </tr>
   <tr>
     <td>7.</td>
@@ -300,7 +300,7 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/missing_values/missing_values-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/missing_values/missing_values-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td>Tabula merges columns again, Camelot doesn't.</td>
+    <td>Tabula merges some columns, Camelot gets them correctly.</td>
   </tr>
   <tr>
     <td>9.</td>
