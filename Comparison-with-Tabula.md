@@ -267,7 +267,7 @@ The reasoning behind which output is better is provided in the "Comments" column
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/m27/m27-data-tabula-0.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/m27/m27-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td>Tabula merges columns again. Camelot uses its <pre>-split</pre> feature along with column separators to cut the text strings at those coordinates and put them in the correct cells.</td>
+    <td>Tabula merges columns again. Camelot uses its "-split" feature along with column separators to cut the text strings at those coordinates and put them in the correct cells.</td>
   </tr>
   <tr>
     <td>7.</td>
