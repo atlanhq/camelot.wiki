@@ -215,7 +215,7 @@ The reasoning behind which output is better is provided in the "Comments" column
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/birdisland/birdisland-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/birdisland/birdisland-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Tabula</td>
-    <td></td>
+    <td>Even though the detected table is correct, Camelot gets duplicate strings in the same cells. Bug filed. [#103](https://github.com/socialcopsdev/camelot/issues/103).</td>
   </tr>
   <tr>
     <td>3.</td>
@@ -228,7 +228,7 @@ The reasoning behind which output is better is provided in the "Comments" column
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/budget/budget-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/budget/budget-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td></td>
+    <td>Tabula merges the last two columns into one, Camelot gets it right.</td>
   </tr>
   <tr>
     <td>4.</td>
@@ -241,7 +241,7 @@ The reasoning behind which output is better is provided in the "Comments" column
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/district_health/district_health-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/district_health/district_health-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td></td>
+    <td>Tabula merges all the data columns, making the data unusable. Camelot assigns the data points to the correct cells.</td>
   </tr>
   <tr>
     <td>5.</td>
@@ -254,7 +254,7 @@ The reasoning behind which output is better is provided in the "Comments" column
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/health/health-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/health/health-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td></td>
+    <td>Same as above.</td>
   </tr>
   <tr>
     <td>6.</td>
@@ -267,7 +267,7 @@ The reasoning behind which output is better is provided in the "Comments" column
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/m27/m27-data-tabula-0.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/m27/m27-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td></td>
+    <td>Tabula merges columns again. Camelot uses its <pre>-split</pre> feature along with column separators to cut the text strings at those coordinates and put them in the correct cells.</td>
   </tr>
   <tr>
     <td>7.</td>
@@ -293,7 +293,7 @@ The reasoning behind which output is better is provided in the "Comments" column
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/missing_values/missing_values-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/missing_values/missing_values-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td></td>
+    <td>Tabula merges columns again, Camelot doesn't.</td>
   </tr>
   <tr>
     <td>9.</td>
