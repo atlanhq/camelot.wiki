@@ -1,3 +1,5 @@
+## Lattice
+
 <table>
   <tr>
     <th>n</th>
@@ -153,3 +155,5 @@
     <td></td>
   </tr>
 </table>
+
+## Stream
