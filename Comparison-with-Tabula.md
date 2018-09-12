@@ -157,3 +157,159 @@
 </table>
 
 ## Stream
+
+<table>
+  <tr>
+    <th>n</th>
+    <th>PDF</th>
+    <th>Notes</th>
+    <th colspan="2">Table detected correctly?</th>
+    <th colspan="2">Extra configuration used?</th>
+    <th colspan="2">Result</th>
+    <th>Which has better output?</th>
+    <th>Comments</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>Tabula</td>
+    <td>Camelot</td>
+    <td>Tabula</td>
+    <td>Camelot</td>
+    <td>Tabula</td>
+    <td>Camelot</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>1.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/12s0324/12s0324.pdf">12s0324.pdf</a></td>
+    <td>There are two tables on a single page.</td>
+    <td>:heavy_check_mark:</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td><pre>-T 30,590,385,340 -T 30,293,390,62</pre></td>
+    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/12s0324/12s0324-data-tabula-0.csv.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/12s0324/12s0324-data-tabula-1.csv.csv">csv2</a></li></ul></td>
+    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/12s0324/12s0324-data-camelot-page-1-table-1.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/12s0324/12s0324-data-camelot-page-1-table-2.csv">csv2</a></li></ul></td>
+    <td>Both</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>2.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/birdisland/birdisland.pdf">birdisland.pdf</a></td>
+    <td>PDF is encrypted.</td>
+    <td>:heavy_check_mark:</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td><pre>-T 73,577,541,158</pre></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/birdisland/birdisland-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/birdisland/birdisland-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td>Tabula</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>3.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/budget/budget.pdf">budget.pdf</a></td>
+    <td></td>
+    <td>:heavy_check_mark:</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>No</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/budget/budget-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/budget/budget-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td>Camelot</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>4.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/district_health/district_health.pdf">district_health.pdf</a></td>
+    <td></td>
+    <td>:heavy_check_mark:</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>No</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/district_health/district_health-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/district_health/district_health-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td>Camelot</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>5.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/health/health.pdf">health.pdf</a></td>
+    <td></td>
+    <td>:heavy_check_mark:</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>No</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/health/health-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/health/health-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td>Camelot</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>6.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/m27/m27.pdf">m27.pdf</a></td>
+    <td>The text is very close. (difficult to differentiate between columns)</td>
+    <td>:heavy_check_mark:</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td><pre>-C 72,95,209,327,442,529,566,606,683</pre> <pre>-split</pre></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/m27/m27-data-tabula-0.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/m27/m27-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td>Camelot</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>7.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/mexican_towns/mexican_towns.pdf">mexican_towns.pdf</a></td>
+    <td></td>
+    <td>:heavy_check_mark:</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>No</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/mexican_towns/mexican_towns-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/mexican_towns/mexican_towns-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td>Both</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>8.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/missing_values/missing_values.pdf">missing_values.pdf</a></td>
+    <td>Two columns don't have any values.</td>
+    <td>:heavy_check_mark:</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>No</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/missing_values/missing_values-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/missing_values/missing_values-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td>Camelot</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>9.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/population_growth/population_growth.pdf">population_growth.pdf</a></td>
+    <td></td>
+    <td>:heavy_check_mark:</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>No</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/population_growth/population_growth-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/population_growth/population_growth-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td>Both</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>10.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/us-007/us-007.pdf">us-007.pdf</a></td>
+    <td>There is a small table between two paragraphs.</td>
+    <td>:x:</td>
+    <td>NA</td>
+    <td>Bounding box on UI</td>
+    <td>-T 316,499,566,337</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/us-007/us-007-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/us-007/us-007-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td>Both</td>
+    <td></td>
+  </tr>
+</table>
