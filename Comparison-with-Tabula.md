@@ -42,7 +42,7 @@
     <td>:x: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_1/background_lines_1-table-detection-tabula.png">image</a></td>
     <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_1/background_lines_1-table-detection-camelot.png">image</a></td>
     <td>NA</td>
-    <td>`-back`</td>
+    <td><pre>-back</pre></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_1/background_lines_1-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_1/background_lines_1-data-camelot-page-1-table-2.csv">csv</a></td>
     <td>Both</td>
@@ -55,7 +55,7 @@
     <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_2/background_lines_2-table-detection-tabula.png">image</a></td>
     <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_2/background_lines_2-table-detection-camelot.png">image</a></td>
     <td>NA</td>
-    <td>`-scale 40` `-back`</td>
+    <td><pre>-scale 40</pre> <pre>-back</pre></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_2/background_lines_2-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_2/background_lines_2-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
@@ -81,7 +81,7 @@
     <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_2/column_span_2-table-detection-tabula.png">image</a></td>
     <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_2/column_span_2-table-detection-tabula.png">image</a></td>
     <td>NA</td>
-    <td>`-scale 40`</td>
+    <td><pre>-scale 40</pre></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_2/column_span_2-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_2/column_span_2-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
@@ -94,7 +94,7 @@
     <td>:heavy_check_mark: (almost) <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/electoral_roll/electoral_roll-table-detection-tabula.png">image</a></td>
     <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/electoral_roll/electoral_roll-table-detection-camelot.png">image</a></td>
     <td>NA</td>
-    <td>`-scale 40` `-I 1`</td>
+    <td><pre>-scale 40</pre> <pre>-I 1</pre></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/electoral_roll/electoral_roll-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/electoral_roll/electoral_roll-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
@@ -120,7 +120,7 @@
     <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/row_span/row_span-table-detection-tabula.png">image</a></td>
     <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/row_span/row_span-table-detection-camelot.png">image</a></td>
     <td>NA</td>
-    <td>`-scale 40` `-block 99` `-const -20`</td>
+    <td><pre>-scale 40</pre> <pre>-block 99</pre> <pre>-const -20</pre></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/row_span/row_span-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/row_span/row_span-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
