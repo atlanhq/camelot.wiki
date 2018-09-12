@@ -44,7 +44,7 @@ The reasoning behind which output is better is provided in the "Comments" column
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/agstat/agstat-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/agstat/agstat-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td></td>
+    <td>Tabula doesn't output all the header text. Camelot gets all the headers in the correct cells, albeit in reverse order in some cases.</td>
   </tr>
   <tr>
     <td>2.</td>
@@ -70,7 +70,7 @@ The reasoning behind which output is better is provided in the "Comments" column
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_2/background_lines_2-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_2/background_lines_2-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td></td>
+    <td>Tabula shifts some of the rows left, making the output unusable. Camelot gets the table as is.</td>
   </tr>
   <tr>
     <td>4.</td>
@@ -83,7 +83,7 @@ The reasoning behind which output is better is provided in the "Comments" column
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_1/column_span_1-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_1/column_span_1-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td></td>
+    <td>Camelot gets the header in the correct cells.</td>
   </tr>
   <tr>
     <td>5.</td>
@@ -96,7 +96,7 @@ The reasoning behind which output is better is provided in the "Comments" column
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_2/column_span_2-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_2/column_span_2-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td></td>
+    <td>Tabula moves some data points to the left, Camelot gets them as they are. (For ex: The number 1728)</td>
   </tr>
   <tr>
     <td>6.</td>
@@ -109,7 +109,7 @@ The reasoning behind which output is better is provided in the "Comments" column
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/electoral_roll/electoral_roll-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/electoral_roll/electoral_roll-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td></td>
+    <td>Camelot is able to get some usable text out which can be cleaned using pattern matching. Tabula doesn't.</td>
   </tr>
   <tr>
     <td>7.</td>
@@ -122,7 +122,7 @@ The reasoning behind which output is better is provided in the "Comments" column
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/rotated/rotated-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/rotated/rotated-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td></td>
+    <td>Tabula output is unusable, Camelot gets the table out as is.</td>
   </tr>
   <tr>
     <td>8.</td>
@@ -135,7 +135,7 @@ The reasoning behind which output is better is provided in the "Comments" column
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/row_span/row_span-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/row_span/row_span-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td></td>
+    <td>Tabula moves some data points to the left, Camelot assigns them to the right cell. Check out the totals near the bottom-right.</td>
   </tr>
   <tr>
     <td>9.</td>
@@ -148,7 +148,7 @@ The reasoning behind which output is better is provided in the "Comments" column
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_1/twotables_1-data-tabula.csv">csv</a></td>
     <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_1/twotables_1-data-camelot-page-1-table-1.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_1/twotables_1-data-camelot-page-1-table-2.csv">csv2</a></li></ul></td>
     <td>Camelot</td>
-    <td></td>
+    <td>Tabula output is unusable, Camelot gets the tables out as they are.</td>
   </tr>
   <tr>
     <td>10.</td>
