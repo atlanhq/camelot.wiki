@@ -306,7 +306,7 @@
     <td>:x:</td>
     <td>NA</td>
     <td>Bounding box on UI</td>
-    <td>-T 316,499,566,337</td>
+    <td><pre>-T 316,499,566,337</pre></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/us-007/us-007-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/us-007/us-007-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Both</td>
