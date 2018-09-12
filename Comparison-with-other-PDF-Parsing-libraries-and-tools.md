@@ -12,7 +12,7 @@ We took 10 PDFs of each type (lines, for Lattice and whitespaces between tables 
 
 **Note: We have better table detection for Stream cases in the works.** [#102](https://github.com/socialcopsdev/camelot/issues/102)
 
-We put a ✔️ in the "Table detected correctly?" column if the table was detected accurately (providing an image of the detected table with it) and ❌ if it was not. The reasoning behind which output is better is provided in the "Comments" column.
+We put a ✔️ in the "Table detected correctly?" column if the table was detected accurately and ❌ if it was not (providing an image of the detected table in both cases). The reasoning behind which output is better is provided in the "Comments" column.
 
 ## Lattice
 
