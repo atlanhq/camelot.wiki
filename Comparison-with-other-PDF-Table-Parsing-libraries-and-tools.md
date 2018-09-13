@@ -206,7 +206,7 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
     <td>NA</td>
     <td>NA</td>
     <td><pre>-T 30,590,385,340 -T 30,293,390,62</pre></td>
-    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/12s0324/12s0324-data-tabula-0.csv.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/12s0324/12s0324-data-tabula-1.csv.csv">csv2</a></li></ul></td>
+    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/12s0324/12s0324-data-tabula-0.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/12s0324/12s0324-data-tabula-1.csv">csv2</a></li></ul></td>
     <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/12s0324/12s0324-data-camelot-page-1-table-1.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/12s0324/12s0324-data-camelot-page-1-table-2.csv">csv2</a></li></ul></td>
     <td>Both</td>
     <td></td>
