@@ -42,131 +42,131 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
   </tr>
   <tr>
     <td>1.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/agstat/agstat.pdf">agstat.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat.pdf">agstat.pdf</a></td>
     <td>Header text is vertical, columns span multiple cells.</td>
-    <td>:x: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/agstat/agstat-table-detection-tabula.png">image</a></td>
-    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/agstat/agstat-table-detection-camelot.png">image</a></td>
+    <td>:x: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat-table-detection-tabula.png">image</a></td>
+    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat-table-detection-camelot.png">image</a></td>
     <td>NA</td>
     <td>No</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/agstat/agstat-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/agstat/agstat-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
     <td>Tabula doesn't output all the header text. Camelot gets all the headers in the correct cells, albeit in reverse order in some cases.</td>
   </tr>
   <tr>
     <td>2.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_1/background_lines_1.pdf">background_lines_1.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/background_lines_1/background_lines_1.pdf">background_lines_1.pdf</a></td>
     <td>The lines are in background.</td>
-    <td>:x: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_1/background_lines_1-table-detection-tabula.png">image</a></td>
-    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_1/background_lines_1-table-detection-camelot.png">image</a></td>
+    <td>:x: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/background_lines_1/background_lines_1-table-detection-tabula.png">image</a></td>
+    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/background_lines_1/background_lines_1-table-detection-camelot.png">image</a></td>
     <td>NA</td>
     <td><pre>-back</pre></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_1/background_lines_1-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_1/background_lines_1-data-camelot-page-1-table-2.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/background_lines_1/background_lines_1-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/background_lines_1/background_lines_1-data-camelot-page-1-table-2.csv">csv</a></td>
     <td>Both</td>
     <td></td>
   </tr>
   <tr>
     <td>3.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_2/background_lines_2.pdf">background_lines_2.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/background_lines_2/background_lines_2.pdf">background_lines_2.pdf</a></td>
     <td>The lines are in background.</td>
-    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_2/background_lines_2-table-detection-tabula.png">image</a></td>
-    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_2/background_lines_2-table-detection-camelot.png">image</a></td>
+    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/background_lines_2/background_lines_2-table-detection-tabula.png">image</a></td>
+    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/background_lines_2/background_lines_2-table-detection-camelot.png">image</a></td>
     <td>NA</td>
     <td><pre>-scale 40</pre> <pre>-back</pre></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_2/background_lines_2-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/background_lines_2/background_lines_2-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/background_lines_2/background_lines_2-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/background_lines_2/background_lines_2-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
     <td>Tabula shifts some of the data points towards the left. Camelot gets the table as is.</td>
   </tr>
   <tr>
     <td>4.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_1/column_span_1.pdf">column_span_1.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_1/column_span_1.pdf">column_span_1.pdf</a></td>
     <td>Columns spans multiple cells.</td>
-    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_1/column_span_1-table-detection-tabula.png">image</a></td>
-    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_1/column_span_1-table-detection-camelot.png">image</a></td>
+    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_1/column_span_1-table-detection-tabula.png">image</a></td>
+    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_1/column_span_1-table-detection-camelot.png">image</a></td>
     <td>NA</td>
     <td>No</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_1/column_span_1-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_1/column_span_1-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_1/column_span_1-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_1/column_span_1-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
     <td>Tabula moves some headers on the top-right to the left. Camelot gets them in the correct cells.</td>
   </tr>
   <tr>
     <td>5.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_2/column_span_2.pdf">column_span_2.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_2/column_span_2.pdf">column_span_2.pdf</a></td>
     <td>Columns spans multiple cells.</td>
-    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_2/column_span_2-table-detection-tabula.png">image</a></td>
-    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_2/column_span_2-table-detection-tabula.png">image</a></td>
+    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_2/column_span_2-table-detection-tabula.png">image</a></td>
+    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_2/column_span_2-table-detection-tabula.png">image</a></td>
     <td>NA</td>
     <td><pre>-scale 40</pre></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_2/column_span_2-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/column_span_2/column_span_2-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_2/column_span_2-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_2/column_span_2-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
     <td>Tabula shifts some of the data points towards the left. Camelot gets the table as is. (For ex: The number 1728)</td>
   </tr>
   <tr>
     <td>6.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/electoral_roll/electoral_roll.pdf">electoral_roll.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/electoral_roll/electoral_roll.pdf">electoral_roll.pdf</a></td>
     <td>Very unusual table.</td>
-    <td>:heavy_check_mark: (almost) <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/electoral_roll/electoral_roll-table-detection-tabula.png">image</a></td>
-    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/electoral_roll/electoral_roll-table-detection-camelot.png">image</a></td>
+    <td>:heavy_check_mark: (almost) <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/electoral_roll/electoral_roll-table-detection-tabula.png">image</a></td>
+    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/electoral_roll/electoral_roll-table-detection-camelot.png">image</a></td>
     <td>NA</td>
     <td><pre>-scale 40</pre> <pre>-I 1</pre></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/electoral_roll/electoral_roll-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/electoral_roll/electoral_roll-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/electoral_roll/electoral_roll-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/electoral_roll/electoral_roll-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
     <td>Tabula doesn't give an output. Camelot is able to get all text out, which is usable by cleaning after some patter matching.</td>
   </tr>
   <tr>
     <td>7.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/rotated/rotated.pdf">rotated.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/rotated/rotated.pdf">rotated.pdf</a></td>
     <td>The table is rotated counter-clockwise.</td>
-    <td>:x: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/rotated/rotated-table-detection-tabula.png">image</a></td>
-    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/rotated/rotated-table-detection-camelot.png">image</a></td>
+    <td>:x: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/rotated/rotated-table-detection-tabula.png">image</a></td>
+    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/rotated/rotated-table-detection-camelot.png">image</a></td>
     <td>NA</td>
     <td>No</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/rotated/rotated-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/rotated/rotated-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/rotated/rotated-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/rotated/rotated-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
     <td>Tabula output is unusable, Camelot gets the table out as is.</td>
   </tr>
   <tr>
     <td>8.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/row_span/row_span.pdf">row_span_1.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/row_span/row_span.pdf">row_span_1.pdf</a></td>
     <td>Rows span multiple cells.</td>
-    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/row_span/row_span-table-detection-tabula.png">image</a></td>
-    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/row_span/row_span-table-detection-camelot.png">image</a></td>
+    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/row_span/row_span-table-detection-tabula.png">image</a></td>
+    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/row_span/row_span-table-detection-camelot.png">image</a></td>
     <td>NA</td>
     <td><pre>-scale 40</pre> <pre>-block 99</pre> <pre>-const -20</pre></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/row_span/row_span-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/row_span/row_span-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/row_span/row_span-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/row_span/row_span-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
     <td>Tabula shifts some of the data points towards the left. Camelot gets the table as is. Check out the totals near the bottom-right.</td>
   </tr>
   <tr>
     <td>9.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_1/twotables_1.pdf">twotables_1.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1.pdf">twotables_1.pdf</a></td>
     <td>There are two tables on a single page.</td>
-    <td>:heavy_check_mark: (almost) <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_1/twotables_1-table-detection-tabula.png">image</a></td>
-    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_1/twotables_1-table-detection-camelot.png">image</a></td>
+    <td>:heavy_check_mark: (almost) <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1-table-detection-tabula.png">image</a></td>
+    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1-table-detection-camelot.png">image</a></td>
     <td>NA</td>
     <td>No</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_1/twotables_1-data-tabula.csv">csv</a></td>
-    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_1/twotables_1-data-camelot-page-1-table-1.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_1/twotables_1-data-camelot-page-1-table-2.csv">csv2</a></li></ul></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1-data-tabula.csv">csv</a></td>
+    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1-data-camelot-page-1-table-1.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1-data-camelot-page-1-table-2.csv">csv2</a></li></ul></td>
     <td>Camelot</td>
     <td>Tabula output is unusable, Camelot gets the tables out as they are.</td>
   </tr>
   <tr>
     <td>10.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_2/twotables_2.pdf">twotables_2.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2.pdf">twotables_2.pdf</a></td>
     <td>There are two tables on a single page.</td>
-    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_2/twotables_2-table-detection-tabula.png">image</a></td>
-    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_2/twotables_2-table-detection-camelot.png">image</a></td>
+    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-table-detection-tabula.png">image</a></td>
+    <td>:heavy_check_mark: <a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-table-detection-camelot.png">image</a></td>
     <td></td>
     <td>No</td>
-    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_2/twotables_2-tabula-0.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_2/twotables_2-tabula-1.csv">csv2</a></li></ul></td>
-    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_2/twotables_2-data-camelot-page-1-table-1.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/lattice/twotables_2/twotables_2-data-camelot-page-1-table-2.csv">csv2</a></li></ul></td>
+    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-tabula-0.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-tabula-1.csv">csv2</a></li></ul></td>
+    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-data-camelot-page-1-table-1.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-data-camelot-page-1-table-2.csv">csv2</a></li></ul></td>
     <td>Both</td>
     <td></td>
   </tr>
@@ -200,131 +200,131 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
   </tr>
   <tr>
     <td>1.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/12s0324/12s0324.pdf">12s0324.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/12s0324/12s0324.pdf">12s0324.pdf</a></td>
     <td>There are two tables on a single page.</td>
     <td>:heavy_check_mark:</td>
     <td>NA</td>
     <td>NA</td>
     <td><pre>-T 30,590,385,340 -T 30,293,390,62</pre></td>
-    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/12s0324/12s0324-data-tabula-0.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/12s0324/12s0324-data-tabula-1.csv">csv2</a></li></ul></td>
-    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/12s0324/12s0324-data-camelot-page-1-table-1.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/12s0324/12s0324-data-camelot-page-1-table-2.csv">csv2</a></li></ul></td>
+    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/12s0324/12s0324-data-tabula-0.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/12s0324/12s0324-data-tabula-1.csv">csv2</a></li></ul></td>
+    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/12s0324/12s0324-data-camelot-page-1-table-1.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/12s0324/12s0324-data-camelot-page-1-table-2.csv">csv2</a></li></ul></td>
     <td>Both</td>
     <td></td>
   </tr>
   <tr>
     <td>2.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/birdisland/birdisland.pdf">birdisland.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/birdisland/birdisland.pdf">birdisland.pdf</a></td>
     <td>PDF is encrypted.</td>
     <td>:heavy_check_mark:</td>
     <td>NA</td>
     <td>NA</td>
     <td><pre>-T 73,577,541,158</pre></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/birdisland/birdisland-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/birdisland/birdisland-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/birdisland/birdisland-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/birdisland/birdisland-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Tabula</td>
     <td>Even though the detected table is correct, Camelot gets duplicate strings in the same cells. Bug filed. [#103](https://github.com/socialcopsdev/camelot/issues/103).</td>
   </tr>
   <tr>
     <td>3.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/budget/budget.pdf">budget.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/budget/budget.pdf">budget.pdf</a></td>
     <td></td>
     <td>:heavy_check_mark:</td>
     <td>NA</td>
     <td>NA</td>
     <td>No</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/budget/budget-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/budget/budget-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/budget/budget-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/budget/budget-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
     <td>Tabula merges the last two columns into one, Camelot gets them correctly.</td>
   </tr>
   <tr>
     <td>4.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/district_health/district_health.pdf">district_health.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/district_health/district_health.pdf">district_health.pdf</a></td>
     <td></td>
     <td>:heavy_check_mark:</td>
     <td>NA</td>
     <td>NA</td>
     <td>No</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/district_health/district_health-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/district_health/district_health-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/district_health/district_health-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/district_health/district_health-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
     <td>Tabula merges all the columns. Camelot assigns the data points to the correct cells.</td>
   </tr>
   <tr>
     <td>5.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/health/health.pdf">health.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/health/health.pdf">health.pdf</a></td>
     <td></td>
     <td>:heavy_check_mark:</td>
     <td>NA</td>
     <td>NA</td>
     <td>No</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/health/health-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/health/health-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/health/health-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/health/health-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
     <td>Same as above.</td>
   </tr>
   <tr>
     <td>6.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/m27/m27.pdf">m27.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/m27/m27.pdf">m27.pdf</a></td>
     <td>The text is very close. (difficult to differentiate between columns)</td>
     <td>:heavy_check_mark:</td>
     <td>NA</td>
     <td>NA</td>
     <td><pre>-C 72,95,209,327,442,529,566,606,683</pre> <pre>-split</pre></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/m27/m27-data-tabula-0.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/m27/m27-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/m27/m27-data-tabula-0.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/m27/m27-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
     <td>Tabula merges some columns. Camelot uses its "-split" feature along with column separators to cut the text strings at those coordinates and put them in the correct cells.</td>
   </tr>
   <tr>
     <td>7.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/mexican_towns/mexican_towns.pdf">mexican_towns.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/mexican_towns/mexican_towns.pdf">mexican_towns.pdf</a></td>
     <td></td>
     <td>:heavy_check_mark:</td>
     <td>NA</td>
     <td>NA</td>
     <td>No</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/mexican_towns/mexican_towns-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/mexican_towns/mexican_towns-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/mexican_towns/mexican_towns-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/mexican_towns/mexican_towns-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Both</td>
     <td></td>
   </tr>
   <tr>
     <td>8.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/missing_values/missing_values.pdf">missing_values.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/missing_values/missing_values.pdf">missing_values.pdf</a></td>
     <td>Two columns don't have any values.</td>
     <td>:heavy_check_mark:</td>
     <td>NA</td>
     <td>NA</td>
     <td>No</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/missing_values/missing_values-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/missing_values/missing_values-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/missing_values/missing_values-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/missing_values/missing_values-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
     <td>Tabula merges some columns, Camelot gets them correctly.</td>
   </tr>
   <tr>
     <td>9.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/population_growth/population_growth.pdf">population_growth.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/population_growth/population_growth.pdf">population_growth.pdf</a></td>
     <td></td>
     <td>:heavy_check_mark:</td>
     <td>NA</td>
     <td>NA</td>
     <td>No</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/population_growth/population_growth-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/population_growth/population_growth-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/population_growth/population_growth-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/population_growth/population_growth-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Both</td>
     <td></td>
   </tr>
   <tr>
     <td>10.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/us-007/us-007.pdf">us-007.pdf</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/us-007/us-007.pdf">us-007.pdf</a></td>
     <td>There is a small table between two paragraphs.</td>
     <td>:x:</td>
     <td>NA</td>
     <td>Bounding box on UI</td>
     <td><pre>-T 316,499,566,337</pre></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/us-007/us-007-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/docs/docs/benchmark/stream/us-007/us-007-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/us-007/us-007-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/us-007/us-007-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Both</td>
     <td></td>
   </tr>
