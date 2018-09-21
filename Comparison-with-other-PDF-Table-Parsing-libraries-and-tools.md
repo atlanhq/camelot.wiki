@@ -116,7 +116,7 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/electoral_roll/electoral_roll-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/electoral_roll/electoral_roll-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td>Tabula doesn't give an output. Camelot is able to get all text out, which is usable by cleaning after some patter matching.</td>
+    <td>Tabula doesn't give an output. Camelot is able to get all text out while preserving the table structure, which is usable by cleaning after some patter matching.</td>
   </tr>
   <tr>
     <td>7.</td>
