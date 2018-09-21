@@ -317,15 +317,15 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
   </tr>
   <tr>
     <td>10.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/us-007/us-007.pdf">us-007.pdf</a></td>
-    <td>There is a small table between two paragraphs.</td>
-    <td>:x:</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/superscript/superscript.pdf">superscript.pdf</a></td>
+    <td>A number has another number in superscript. (Refer the 2nd column for row starting with Kerala)</td>
+    <td>:heavy_check_mark:</td>
     <td>NA</td>
-    <td>Bounding box on UI</td>
-    <td><pre>-T 316,499,566,337</pre></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/us-007/us-007-data-tabula.csv">csv</a></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/us-007/us-007-data-camelot-page-1-table-1.csv">csv</a></td>
-    <td>Both</td>
-    <td></td>
+    <td>NA</td>
+    <td><pre>-flag</pre></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/superscript/superscript-data-tabula.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/superscript/superscript-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td>Camelot</td>
+    <td>Tabula merges the superscript with the number, which doesn't matter in this case due to the decimal point but can change the number by 10x without the point. Camelot uses a configuration parameter to delimit the superscript with <pre>&lt;s&gt;&lt;/s&gt;</pre> so that it can be handled during cleaning.</td>
   </tr>
 </table>
