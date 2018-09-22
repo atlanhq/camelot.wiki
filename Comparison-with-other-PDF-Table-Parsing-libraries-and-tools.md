@@ -332,4 +332,224 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
 
 # [pdf-table-extract](https://github.com/ashima/pdf-table-extract)
 
+<table>
+  <tr>
+    <th>n</th>
+    <th>PDF</th>
+    <th>Notes</th>
+    <th colspan="2">Result</th>
+    <th>Which has better output?</th>
+    <th>Comments</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>pdf-table-extract</td>
+    <td>Camelot</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>1.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat.pdf">agstat.pdf</a></td>
+    <td>Header text is vertical, columns span multiple cells.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat-data-pdf-table-extract-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td>Camelot</td>
+    <td>Tabula doesn't output all the header text. Camelot gets all the headers in the correct cells, albeit in reverse order in some cases.</td>
+  </tr>
+  <tr>
+    <td>2.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_1/column_span_1.pdf">column_span_1.pdf</a></td>
+    <td>Columns spans multiple cells.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_1/column_span_1-data-pdf-table-extract-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_1/column_span_1-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>3.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/rotated/rotated.pdf">rotated.pdf</a></td>
+    <td>The table is rotated counter-clockwise.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/rotated/rotated-data-pdf-table-extract-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/rotated/rotated-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>4.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1.pdf">twotables_1.pdf</a></td>
+    <td>There are two tables on a single page.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1-data-pdf-table-extract-page-1-table-1.csv">csv</a></td>
+    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1-data-camelot-page-1-table-1.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1-data-camelot-page-1-table-2.csv">csv2</a></li></ul></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>5.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2.pdf">twotables_2.pdf</a></td>
+    <td>There are two tables on a single page.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-pdf-table-extract-page-1-table-1.csv">csv</a></td>
+    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-data-camelot-page-1-table-1.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-data-camelot-page-1-table-2.csv">csv2</a></li></ul></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>6.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/budget/budget.pdf">budget.pdf</a></td>
+    <td></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/budget/budget-data-pdf-table-extract-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/budget/budget-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>7.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/district_health/district_health.pdf">district_health.pdf</a></td>
+    <td></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/district_health/district_health-data-pdf-table-extract-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/district_health/district_health-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>8.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/health/health.pdf">health.pdf</a></td>
+    <td></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/health/health-data-pdf-table-extract-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/health/health-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>9.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/mexican_towns/mexican_towns.pdf">mexican_towns.pdf</a></td>
+    <td></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/mexican_towns/mexican_towns-data-pdf-table-extract-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/mexican_towns/mexican_towns-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>10.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/missing_values/missing_values.pdf">missing_values.pdf</a></td>
+    <td>Two columns don't have any values.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/missing_values/missing_values-data-pdf-table-extract-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/missing_values/missing_values-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
 # [pdftables](https://github.com/drj11/pdftables)
+
+<table>
+  <tr>
+    <th>n</th>
+    <th>PDF</th>
+    <th>Notes</th>
+    <th colspan="2">Result</th>
+    <th>Which has better output?</th>
+    <th>Comments</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>pdftables</td>
+    <td>Camelot</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>1.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat.pdf">agstat.pdf</a></td>
+    <td>Header text is vertical, columns span multiple cells.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td>Camelot</td>
+    <td>Tabula doesn't output all the header text. Camelot gets all the headers in the correct cells, albeit in reverse order in some cases.</td>
+  </tr>
+  <tr>
+    <td>2.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_1/column_span_1.pdf">column_span_1.pdf</a></td>
+    <td>Columns spans multiple cells.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_1/column_span_1-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_1/column_span_1-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>3.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/rotated/rotated.pdf">rotated.pdf</a></td>
+    <td>The table is rotated counter-clockwise.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/rotated/rotated-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/rotated/rotated-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>4.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1.pdf">twotables_1.pdf</a></td>
+    <td>There are two tables on a single page.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1-data-camelot-page-1-table-1.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1-data-camelot-page-1-table-2.csv">csv2</a></li></ul></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>5.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2.pdf">twotables_2.pdf</a></td>
+    <td>There are two tables on a single page.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-data-camelot-page-1-table-1.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-data-camelot-page-1-table-2.csv">csv2</a></li></ul></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>6.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/budget/budget.pdf">budget.pdf</a></td>
+    <td></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/budget/budget-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/budget/budget-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>7.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/district_health/district_health.pdf">district_health.pdf</a></td>
+    <td></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/district_health/district_health-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/district_health/district_health-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>8.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/health/health.pdf">health.pdf</a></td>
+    <td></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/health/health-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/health/health-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>9.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/mexican_towns/mexican_towns.pdf">mexican_towns.pdf</a></td>
+    <td></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/mexican_towns/mexican_towns-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/mexican_towns/mexican_towns-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>10.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/missing_values/missing_values.pdf">missing_values.pdf</a></td>
+    <td>Two columns don't have any values.</td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/missing_values/missing_values-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/missing_values/missing_values-data-camelot-page-1-table-1.csv">csv</a></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
