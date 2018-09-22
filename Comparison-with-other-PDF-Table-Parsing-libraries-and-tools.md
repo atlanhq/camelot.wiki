@@ -356,8 +356,8 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
     <td>Header text is vertical, columns span multiple cells.</td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat-data-pdf-table-extract-page-1-table-1.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat-data-camelot-page-1-table-1.csv">csv</a></td>
-    <td>Camelot</td>
-    <td>Tabula doesn't output all the header text. Camelot gets all the headers in the correct cells, albeit in reverse order in some cases.</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>2.</td>
@@ -468,8 +468,8 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
     <td>Header text is vertical, columns span multiple cells.</td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat-data-pdftables-page-1-table-1.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat-data-camelot-page-1-table-1.csv">csv</a></td>
-    <td>Camelot</td>
-    <td>Tabula doesn't output all the header text. Camelot gets all the headers in the correct cells, albeit in reverse order in some cases.</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>2.</td>
