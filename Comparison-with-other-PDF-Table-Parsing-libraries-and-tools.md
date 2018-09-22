@@ -332,6 +332,10 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
 
 # [pdf-table-extract](https://github.com/ashima/pdf-table-extract)
 
+5 PDFs of each type were used from the table above, for which Camelot required no extra configuration. Tables from the selected PDFs were parsed using [this script](https://gist.github.com/vinayak-mehta/b042ce545779cf7565e6530036e7a9de) (which uses pdf-table-extract) and Camelot's command-line-interface.
+
+The reasoning behind which output is better is provided in the "Comments" column.
+
 <table>
   <tr>
     <th>n</th>
@@ -443,6 +447,12 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
 </table>
 
 # [pdftables](https://github.com/drj11/pdftables)
+
+The open-source development for pdftables was stopped in September 2013, when it became a [closed-source paid tool](https://pdftables.com/).
+
+Again, 5 PDFs of each type were used from the table above, for which Camelot required no extra configuration. Tables from the selected PDFs were parsed using [this script](https://gist.github.com/vinayak-mehta/9e134715793c70845d0c84fce264e0ec) (which uses pdftables) and Camelot's command-line-interface.
+
+Again, the reasoning behind which output is better is provided in the "Comments" column.
 
 <table>
   <tr>
