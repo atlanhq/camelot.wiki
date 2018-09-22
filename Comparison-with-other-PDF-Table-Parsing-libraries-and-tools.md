@@ -329,3 +329,7 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
     <td>Tabula merges the superscript with the number, which doesn't matter in this case due to the decimal point but can change the number by 10x without the point. Camelot uses a configuration parameter to delimit the superscripts with <pre>&lt;s&gt;&lt;/s&gt;</pre> tags, so that they can be handled during cleaning.</td>
   </tr>
 </table>
+
+# [pdf-table-extract](https://github.com/ashima/pdf-table-extract)
+
+# [pdftables](https://github.com/drj11/pdftables)
