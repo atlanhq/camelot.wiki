@@ -502,7 +502,7 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
     <td>5.</td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2.pdf">twotables_2.pdf</a></td>
     <td>There are two tables on a single page.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-data-pdftables-page-1-table-1.csv">csv</a></td>
     <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-data-camelot-page-1-table-1.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-data-camelot-page-1-table-2.csv">csv2</a></li></ul></td>
     <td></td>
     <td></td>
