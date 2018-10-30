@@ -15,6 +15,7 @@ This page of the wiki details the development roadmap for Camelot. You can check
 
 ## v0.5.0
 
+- Remove ghostscript as a dependency
 - Remove opencv as a dependency
 
 ## v0.n.0
