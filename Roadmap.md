@@ -1,6 +1,4 @@
-This page of the wiki details the development roadmap for Camelot. You can check out the HISTORY.md on the repo to see release history.
-
-**Note: Expect each milestone to be more detailed and linked with issues soon!**
+This page of the wiki details the development roadmap for Camelot. You can check out the [HISTORY.md](https://github.com/socialcopsdev/camelot/blob/master/HISTORY.md) to see release history.
 
 ## v0.2.0
 
