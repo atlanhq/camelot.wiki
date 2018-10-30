@@ -1,6 +1,6 @@
 This page of the wiki details the development roadmap for Camelot. You can check out the [HISTORY.md](https://github.com/socialcopsdev/camelot/blob/master/HISTORY.md) to see release history.
 
-## v0.2.0
+## v0.2.0 ✔️
 
 - ~Port to Python3~ [#81](https://github.com/socialcopsdev/camelot/issues/81)
 
