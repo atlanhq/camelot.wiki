@@ -4,11 +4,14 @@ This page of the wiki details the development roadmap for Camelot. You can check
 
 - ~Port to Python3~ [#81](https://github.com/socialcopsdev/camelot/issues/81)
 
+## v0.3.1
+
+- Make matplotlib an extra and merge [#179](https://github.com/socialcopsdev/camelot/pull/179)
+
 ## v0.4.0
 
 - Add support for URLs in read_pdf [#91](https://github.com/socialcopsdev/camelot/issues/91)
 - Add kwarg to pass pdfminer parameters to read_pdf [#170](https://github.com/socialcopsdev/camelot/issues/170)
-- Make matplotlib an extra and merge [#179](https://github.com/socialcopsdev/camelot/pull/179)
 - Fix text assignment behavior [#170](https://github.com/socialcopsdev/camelot/issues/170), [#141](https://github.com/socialcopsdev/camelot/issues/141) and [#105](https://github.com/socialcopsdev/camelot/issues/105)
 
 ## v0.5.0
