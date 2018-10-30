@@ -22,7 +22,6 @@ This page of the wiki details the development roadmap for Camelot. You can check
 ## v0.6.0
 
 - Automatic table detection for Stream [#102](https://github.com/socialcopsdev/camelot/issues/102)
-- Make it more lightweight by removing distro specific and bulky requirements like ghostscript, OpenCV and matplotlib [#96](https://github.com/socialcopsdev/camelot/issues/96)
 
 ## v0.7.0
 
