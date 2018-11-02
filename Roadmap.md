@@ -4,7 +4,7 @@ This page of the wiki details the development roadmap for Camelot. You can check
 
 - ~Port to Python3~ [#81](https://github.com/socialcopsdev/camelot/issues/81)
 
-## v0.3.1
+## v0.3.1 ✔️
 
 - Make matplotlib an extra and merge [#179](https://github.com/socialcopsdev/camelot/pull/179)
 
