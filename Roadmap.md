@@ -8,10 +8,13 @@ This page of the wiki details the development roadmap for Camelot. You can check
 
 - Make matplotlib an extra and merge [#179](https://github.com/socialcopsdev/camelot/pull/179)
 
+## v0.3.2 ✔️
+
+- Public interface to access detected geometries [#186](https://github.com/socialcopsdev/camelot/issues/186)
+
 ## v0.4.0
 
 - Automatic table detection for Stream [#102](https://github.com/socialcopsdev/camelot/issues/102)
-- Public interface to access detected geometries [#186](https://github.com/socialcopsdev/camelot/issues/186)
 
 ## v0.5.0
 
