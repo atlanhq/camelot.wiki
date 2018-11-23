@@ -12,14 +12,14 @@ This page of the wiki details the development roadmap for Camelot. You can check
 
 - Public interface to access detected geometries [#186](https://github.com/socialcopsdev/camelot/issues/186)
 
-## v0.4.0
+## v0.4.0 ✔️
 
-- Add `--verbose` flag [#204](https://github.com/socialcopsdev/camelot/issues/204)
-- Fix text assignment behavior [#192](https://github.com/socialcopsdev/camelot/issues/192), [#170](https://github.com/socialcopsdev/camelot/issues/170), [#141](https://github.com/socialcopsdev/camelot/issues/141) and [#105](https://github.com/socialcopsdev/camelot/issues/105)
+- Automatic table detection for Stream [#102](https://github.com/socialcopsdev/camelot/issues/102)
 
 ## v0.5.0
 
-- Automatic table detection for Stream [#102](https://github.com/socialcopsdev/camelot/issues/102)
+- Add `--verbose` flag [#204](https://github.com/socialcopsdev/camelot/issues/204)
+- Fix text assignment behavior [#192](https://github.com/socialcopsdev/camelot/issues/192), [#170](https://github.com/socialcopsdev/camelot/issues/170), [#141](https://github.com/socialcopsdev/camelot/issues/141) and [#105](https://github.com/socialcopsdev/camelot/issues/105)
 
 ## v0.6.0
 
