@@ -1,5 +1,9 @@
 This page of the wiki details the development roadmap for Camelot. You can check out the [HISTORY.md](https://github.com/socialcopsdev/camelot/blob/master/HISTORY.md) to see release history.
 
+TODO:
+- Create debian package.
+- Update comparison wiki. [#183](https://github.com/socialcopsdev/camelot/issues/183)
+
 ## v0.2.0 ✔️
 
 - Port to Python3 [#81](https://github.com/socialcopsdev/camelot/issues/81)
