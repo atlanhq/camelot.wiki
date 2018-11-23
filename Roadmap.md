@@ -16,6 +16,10 @@ This page of the wiki details the development roadmap for Camelot. You can check
 
 - Automatic table detection for Stream [#102](https://github.com/socialcopsdev/camelot/issues/102)
 
+## v0.4.1
+
+- Add a plot type for Stream text edges and detected table areas [#207](https://github.com/socialcopsdev/camelot/issues/207)
+
 ## v0.5.0
 
 - Add `--verbose` flag [#204](https://github.com/socialcopsdev/camelot/issues/204)
