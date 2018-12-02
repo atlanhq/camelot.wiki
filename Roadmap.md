@@ -1,8 +1,5 @@
 This page of the wiki details the development roadmap for Camelot. You can check out the [HISTORY.md](https://github.com/socialcopsdev/camelot/blob/master/HISTORY.md) to see release history.
 
-TODO:
-- Create debian package.
-
 ## v0.2.0 ✔️
 
 - Port to Python3 [#81](https://github.com/socialcopsdev/camelot/issues/81)
@@ -55,3 +52,4 @@ TODO:
 ## v0.8.0
 - Add export to sqlite database [#212](https://github.com/socialcopsdev/camelot/issues/212)
 - Move to Pipfile [#90](https://github.com/socialcopsdev/camelot/issues/90)
+- Create debian package [#214](https://github.com/socialcopsdev/camelot/issues/214)
