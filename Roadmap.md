@@ -2,7 +2,6 @@ This page of the wiki details the development roadmap for Camelot. You can check
 
 TODO:
 - Create debian package.
-- Update comparison wiki. [#183](https://github.com/socialcopsdev/camelot/issues/183)
 
 ## v0.2.0 ✔️
 
