@@ -30,8 +30,8 @@ TODO:
 - Add `--verbose` flag [#204](https://github.com/socialcopsdev/camelot/issues/204)
 - Add more plot types to Stream (text edges and table areas) [#207](https://github.com/socialcopsdev/camelot/issues/207)
 - Fix text assignment behavior
+    - [#213](https://github.com/socialcopsdev/camelot/issues/213)
     - [#192](https://github.com/socialcopsdev/camelot/issues/192)
-    - [#170](https://github.com/socialcopsdev/camelot/issues/170)
     - [#141](https://github.com/socialcopsdev/camelot/issues/141)
     - [#105](https://github.com/socialcopsdev/camelot/issues/105)
 
