@@ -57,4 +57,4 @@ This page of the wiki details the development roadmap for Camelot. You can check
     - [#201](https://github.com/socialcopsdev/camelot/issues/201)
     - [#200](https://github.com/socialcopsdev/camelot/issues/200)
     - [#147](https://github.com/socialcopsdev/camelot/issues/147)
-    - [#83](https://github.com/socialcopsdev/camelot/issues/83)
+- Are stats actually usable? Add benchmarks/tests [#83](https://github.com/socialcopsdev/camelot/issues/83)
