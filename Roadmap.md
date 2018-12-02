@@ -26,6 +26,7 @@ TODO:
 
 ## v0.5.0
 
+- Update comparison with Tabula (only for Stream) and pdfplumber [#183](https://github.com/socialcopsdev/camelot/issues/183)
 - Add `--verbose` flag [#204](https://github.com/socialcopsdev/camelot/issues/204)
 - Add more plot types to Stream (text edges and table areas) [#207](https://github.com/socialcopsdev/camelot/issues/207)
 - Fix text assignment behavior
@@ -38,6 +39,7 @@ TODO:
 
 - Add support for URLs in read_pdf [#91](https://github.com/socialcopsdev/camelot/issues/91)
 - Add option to pass pdfminer parameters to read_pdf [#170](https://github.com/socialcopsdev/camelot/issues/170)
+- Add CLI usage examples [#143](https://github.com/socialcopsdev/camelot/issues/143)
 - Fix duplicate strings inside cell
     - [#194](https://github.com/socialcopsdev/camelot/issues/194)
     - [#103](https://github.com/socialcopsdev/camelot/issues/103)
