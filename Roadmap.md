@@ -37,7 +37,3 @@ TODO:
 ## v0.7.0
 
 - Remove ghostscript and opencv as dependencies [#96](https://github.com/socialcopsdev/camelot/issues/96)
-
-## v0.8.0
-
-- OCR for image-based PDFs [#101](https://github.com/socialcopsdev/camelot/issues/101)
