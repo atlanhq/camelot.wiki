@@ -22,18 +22,35 @@ TODO:
 
 ## v0.4.1
 
-- Add a plot type for Stream text edges and detected table areas [#207](https://github.com/socialcopsdev/camelot/issues/207)
+- Fix ModuleNotFoundError (chardet) [#210](https://github.com/socialcopsdev/camelot/issues/210)
 
 ## v0.5.0
 
 - Add `--verbose` flag [#204](https://github.com/socialcopsdev/camelot/issues/204)
-- Fix text assignment behavior [#192](https://github.com/socialcopsdev/camelot/issues/192), [#170](https://github.com/socialcopsdev/camelot/issues/170), [#141](https://github.com/socialcopsdev/camelot/issues/141) and [#105](https://github.com/socialcopsdev/camelot/issues/105)
+- Add more plot types to Stream (text edges and table areas) [#207](https://github.com/socialcopsdev/camelot/issues/207)
+- Fix text assignment behavior
+    - [#192](https://github.com/socialcopsdev/camelot/issues/192)
+    - [#170](https://github.com/socialcopsdev/camelot/issues/170)
+    - [#141](https://github.com/socialcopsdev/camelot/issues/141)
+    - [#105](https://github.com/socialcopsdev/camelot/issues/105)
 
 ## v0.6.0
 
 - Add support for URLs in read_pdf [#91](https://github.com/socialcopsdev/camelot/issues/91)
-- Add kwarg to pass pdfminer parameters to read_pdf [#170](https://github.com/socialcopsdev/camelot/issues/170)
+- Add option to pass pdfminer parameters to read_pdf [#170](https://github.com/socialcopsdev/camelot/issues/170)
+- Fix duplicate strings inside cell
+    - [#194](https://github.com/socialcopsdev/camelot/issues/194)
+    - [#103](https://github.com/socialcopsdev/camelot/issues/103)
 
 ## v0.7.0
 
-- Remove ghostscript and opencv as dependencies [#96](https://github.com/socialcopsdev/camelot/issues/96)
+- Automatically detect between lattice/stream [#211](https://github.com/socialcopsdev/camelot/issues/211)
+- Make PDFHandler more efficient [#106](https://github.com/socialcopsdev/camelot/issues/106)
+- Page splitting is slow for some PDFs [#79](https://github.com/socialcopsdev/camelot/issues/79)
+- Remove ghostscript CLI call or replace it with Pillow
+    - [#152](https://github.com/socialcopsdev/camelot/issues/152)
+    - [#96](https://github.com/socialcopsdev/camelot/issues/96)
+
+## v0.8.0
+- Add export to sqlite database [#212](https://github.com/socialcopsdev/camelot/issues/212)
+- Move to Pipfile [#90](https://github.com/socialcopsdev/camelot/issues/90)
