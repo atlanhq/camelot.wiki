@@ -53,3 +53,8 @@ This page of the wiki details the development roadmap for Camelot. You can check
 - Add export to sqlite database [#212](https://github.com/socialcopsdev/camelot/issues/212)
 - Move to Pipfile [#90](https://github.com/socialcopsdev/camelot/issues/90)
 - Create debian package [#214](https://github.com/socialcopsdev/camelot/issues/214)
+- Image processing/table detection bugs
+    - [#201](https://github.com/socialcopsdev/camelot/issues/201)
+    - [#200](https://github.com/socialcopsdev/camelot/issues/200)
+    - [#147](https://github.com/socialcopsdev/camelot/issues/147)
+    - [#83](https://github.com/socialcopsdev/camelot/issues/83)
