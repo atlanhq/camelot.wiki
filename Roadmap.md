@@ -16,7 +16,7 @@ This page of the wiki details the development roadmap for Camelot. You can check
 
 - Automatic table detection for Stream [#102](https://github.com/socialcopsdev/camelot/issues/102)
 
-## v0.4.1
+## v0.4.1 ✔️
 
 - Fix ModuleNotFoundError (chardet) [#210](https://github.com/socialcopsdev/camelot/issues/210)
 
