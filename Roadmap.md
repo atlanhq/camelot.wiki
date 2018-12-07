@@ -20,6 +20,8 @@ This page of the wiki details the development roadmap for Camelot. You can check
 
 - Fix ModuleNotFoundError (chardet) [#210](https://github.com/socialcopsdev/camelot/issues/210)
 
+This is just the planned issue list associated with each milestone. To see the actual issue list, check out the Github [milestones](https://github.com/socialcopsdev/camelot/milestones).
+
 ## v0.5.0
 
 - Update comparison with Tabula (only for Stream) and pdfplumber [#183](https://github.com/socialcopsdev/camelot/issues/183)
