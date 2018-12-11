@@ -229,7 +229,7 @@ We put a ✔️ in the "Table detected correctly?" column if the table was detec
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/birdisland/birdisland-data-tabula.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/birdisland/birdisland-data-camelot-page-1-table-2.csv">csv</a></td>
     <td>Tabula</td>
-    <td>Camelot detects two tables, and even though the structure is correct, duplicate strings are found in the same cells. Bug filed. [#103](https://github.com/socialcopsdev/camelot/issues/103).</td>
+    <td>Camelot detects two tables, and even though the structure is correct, duplicate strings are found in the same cells. Bug filed. <a href="https://github.com/socialcopsdev/camelot/issues/103">#103</a>.</td>
   </tr>
   <tr>
     <td>3.</td>
