@@ -349,7 +349,7 @@ The reasoning behind which output is better is provided in the "Comments" column
     <td></td>
     <td></td>
     <td></td>
-    <td>pdftables</td>
+    <td>pdfplumber</td>
     <td>Camelot</td>
     <td></td>
     <td></td>
@@ -358,91 +358,91 @@ The reasoning behind which output is better is provided in the "Comments" column
     <td>1.</td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat.pdf">agstat.pdf</a></td>
     <td>Header text is vertical, columns span multiple cells.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat-data-pdfplumber.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/agstat/agstat-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td>pdftables output unusable, merged columns.</td>
+    <td>pdfplumber messes up header text.</td>
   </tr>
   <tr>
     <td>2.</td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_1/column_span_1.pdf">column_span_1.pdf</a></td>
     <td>Columns spans multiple cells.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_1/column_span_1-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_1/column_span_1-data-pdfplumber.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/column_span_1/column_span_1-data-camelot-page-1-table-1.csv">csv</a></td>
-    <td>Camelot</td>
-    <td>pdftables output unusable, merged columns.</td>
+    <td>Both</td>
+    <td></td>
   </tr>
   <tr>
     <td>3.</td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/rotated/rotated.pdf">rotated.pdf</a></td>
     <td>The table is rotated counter-clockwise.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/rotated/rotated-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/rotated/rotated-data-pdfplumber.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/rotated/rotated-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td>pdftables output unusable.</td>
+    <td>pdfplumber output unusable.</td>
   </tr>
   <tr>
     <td>4.</td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1.pdf">twotables_1.pdf</a></td>
     <td>There are two tables on a single page.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1-data-pdfplumber.csv">csv</a></td>
     <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1-data-camelot-page-1-table-1.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_1/twotables_1-data-camelot-page-1-table-2.csv">csv2</a></li></ul></td>
     <td>Camelot</td>
-    <td>pdftables doesn't combine multi-line rows.</td>
+    <td>pdfplumber doesn't identify two tables and output is unusable.</td>
   </tr>
   <tr>
     <td>5.</td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2.pdf">twotables_2.pdf</a></td>
     <td>There are two tables on a single page.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-data-pdfplumber.csv">csv</a></td>
     <td><ul><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-data-camelot-page-1-table-1.csv">csv1</a></li><li><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/lattice/twotables_2/twotables_2-data-camelot-page-1-table-2.csv">csv2</a></li></ul></td>
     <td>Camelot</td>
-    <td>pdftables output unusable, merged columns.</td>
+    <td>pdfplumber doesn't identify two tables and output is unusable.</td>
   </tr>
   <tr>
     <td>6.</td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/budget/budget.pdf">budget.pdf</a></td>
     <td></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/budget/budget-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/jsvine/pdfplumber/issues/96">errored</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/budget/budget-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td>pdftables output unusable, merged columns.</td>
+    <td></td>
   </tr>
   <tr>
     <td>7.</td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/district_health/district_health.pdf">district_health.pdf</a></td>
     <td></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/district_health/district_health-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/district_health/district_health-data-pdfplumber.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/district_health/district_health-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td>pdftables output unusable, merged columns.</td>
+    <td>pdfplumber output unusable, merged columns.</td>
   </tr>
   <tr>
     <td>8.</td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/health/health.pdf">health.pdf</a></td>
     <td></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/health/health-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/health/health-data-pdfplumber.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/health/health-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td>pdftables output unusable, merged columns.</td>
+    <td>pdfplumber output unusable, merged columns.</td>
   </tr>
   <tr>
     <td>9.</td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/mexican_towns/mexican_towns.pdf">mexican_towns.pdf</a></td>
     <td></td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/mexican_towns/mexican_towns-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/jsvine/pdfplumber/issues/96">errored</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/mexican_towns/mexican_towns-data-camelot-page-1-table-1.csv">csv</a></td>
-    <td>Both</td>
+    <td>Camelot</td>
     <td></td>
   </tr>
   <tr>
     <td>10.</td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/missing_values/missing_values.pdf">missing_values.pdf</a></td>
     <td>Two columns don't have any values.</td>
-    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/missing_values/missing_values-data-pdftables-page-1-table-1.csv">csv</a></td>
+    <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/missing_values/missing_values-data-pdfplumber.csv">csv</a></td>
     <td><a href="https://github.com/socialcopsdev/camelot/blob/master/docs/benchmark/stream/missing_values/missing_values-data-camelot-page-1-table-1.csv">csv</a></td>
     <td>Camelot</td>
-    <td>pdftables output unusable, merged columns.</td>
+    <td>pdfplumber output unusable, merged columns.</td>
   </tr>
 </table>
 
