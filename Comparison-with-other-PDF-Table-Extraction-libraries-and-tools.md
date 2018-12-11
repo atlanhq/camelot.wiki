@@ -4,7 +4,7 @@ We believe that Camelot works better than other open-source alternatives out the
 
 We would like your help to keep this document up-to-date. If notice any inconsistency, please let us know by [opening an issue](https://github.com/socialcopsdev/camelot/issues/new?title=Inconsistency+on+comparison+page).
 
-Table of contents
+**Table of contents**
 
 * [Tabula](#Tabula)
 * [pdfplumber](#pdfplumber)
