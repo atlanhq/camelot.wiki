@@ -4,6 +4,13 @@ We believe that Camelot works better than other open-source alternatives out the
 
 We would like your help to keep this document up-to-date. If notice any inconsistency, please let us know by [opening an issue](https://github.com/socialcopsdev/camelot/issues/new?title=Inconsistency+on+comparison+page).
 
+Table of contents
+
+* [Tabula](#Tabula)
+* [pdfplumber](#pdfplumber)
+* [pdftables](#pdftables)
+* [pdf-table-extract](#pdf-table-extract)
+
 # [Tabula](https://github.com/tabulapdf/tabula)
 
 The naming for parsing methods inside Camelot (i.e. Lattice and Stream) was inspired from Tabula. Lattice is used to parse tables that have demarcated lines between cells, while Stream is used to parse tables that have whitespaces between cells to simulate a table structure.
