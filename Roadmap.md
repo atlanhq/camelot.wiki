@@ -1,5 +1,7 @@
 This page of the wiki details the development roadmap for Camelot. You can check out the [HISTORY.md](https://github.com/socialcopsdev/camelot/blob/master/HISTORY.md) to see release history.
 
+**Note: This is just the planned issue list associated with each milestone. To see the actual issue list, check out the Github [milestones](https://github.com/socialcopsdev/camelot/milestones).**
+
 ## v0.2.0 ✔️
 
 - Port to Python3 [#81](https://github.com/socialcopsdev/camelot/issues/81)
@@ -19,8 +21,6 @@ This page of the wiki details the development roadmap for Camelot. You can check
 ## v0.4.1 ✔️
 
 - Fix ModuleNotFoundError (chardet) [#210](https://github.com/socialcopsdev/camelot/issues/210)
-
-**Note: This is just the planned issue list associated with each milestone. To see the actual issue list, check out the Github [milestones](https://github.com/socialcopsdev/camelot/milestones).**
 
 ## v0.5.0 ✔️
 
