@@ -45,6 +45,7 @@ This page of the wiki details the development roadmap for Camelot. You can check
 ## v0.7.0
 
 - Automatically detect between lattice/stream [#211](https://github.com/socialcopsdev/camelot/issues/211)
+- Search for tables in certain page regions [#209](https://github.com/socialcopsdev/camelot/issues/209)
 - Add export to sqlite database [#212](https://github.com/socialcopsdev/camelot/issues/212)
 - Remove ghostscript CLI call or replace it with Pillow
     - [#152](https://github.com/socialcopsdev/camelot/issues/152)
