@@ -52,7 +52,6 @@ This page of the wiki details the development roadmap for Camelot. You can check
 
 ### TODO
 
-- Move to Pipfile [#90](https://github.com/socialcopsdev/camelot/issues/90)
 - Create debian package [#214](https://github.com/socialcopsdev/camelot/issues/214)
 - Make PDFHandler more efficient [#106](https://github.com/socialcopsdev/camelot/issues/106)
 - Page splitting is slow for some PDFs [#79](https://github.com/socialcopsdev/camelot/issues/79)
