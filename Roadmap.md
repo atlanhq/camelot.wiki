@@ -45,16 +45,17 @@ This page of the wiki details the development roadmap for Camelot. You can check
 ## v0.7.0
 
 - Automatically detect between lattice/stream [#211](https://github.com/socialcopsdev/camelot/issues/211)
-- Make PDFHandler more efficient [#106](https://github.com/socialcopsdev/camelot/issues/106)
-- Page splitting is slow for some PDFs [#79](https://github.com/socialcopsdev/camelot/issues/79)
+- Add export to sqlite database [#212](https://github.com/socialcopsdev/camelot/issues/212)
 - Remove ghostscript CLI call or replace it with Pillow
     - [#152](https://github.com/socialcopsdev/camelot/issues/152)
     - [#96](https://github.com/socialcopsdev/camelot/issues/96)
 
-## v0.8.0
-- Add export to sqlite database [#212](https://github.com/socialcopsdev/camelot/issues/212)
+### TODO
+
 - Move to Pipfile [#90](https://github.com/socialcopsdev/camelot/issues/90)
 - Create debian package [#214](https://github.com/socialcopsdev/camelot/issues/214)
+- Make PDFHandler more efficient [#106](https://github.com/socialcopsdev/camelot/issues/106)
+- Page splitting is slow for some PDFs [#79](https://github.com/socialcopsdev/camelot/issues/79)
 - Image processing/table detection bugs
     - [#201](https://github.com/socialcopsdev/camelot/issues/201)
     - [#200](https://github.com/socialcopsdev/camelot/issues/200)
