@@ -33,7 +33,7 @@ This page of the wiki details the development roadmap for Camelot. You can check
     - [#141](https://github.com/socialcopsdev/camelot/issues/141)
     - [#105](https://github.com/socialcopsdev/camelot/issues/105)
 
-## v0.6.0
+## v0.6.0 ✔️
 
 - Add support for URLs in read_pdf [#91](https://github.com/socialcopsdev/camelot/issues/91)
 - Add option to pass pdfminer parameters to read_pdf [#170](https://github.com/socialcopsdev/camelot/issues/170)
