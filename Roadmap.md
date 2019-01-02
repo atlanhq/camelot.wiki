@@ -44,7 +44,7 @@ This page of the wiki details the development roadmap for Camelot. You can check
 
 ## v0.7.0
 
-- Automatically detect between lattice/stream [#211](https://github.com/socialcopsdev/camelot/issues/211)
+- Create debian package [#214](https://github.com/socialcopsdev/camelot/issues/214)
 - Search for tables in certain page regions [#209](https://github.com/socialcopsdev/camelot/issues/209)
 - Add export to sqlite database [#212](https://github.com/socialcopsdev/camelot/issues/212)
 - Remove ghostscript CLI call or replace it with Pillow
@@ -53,7 +53,7 @@ This page of the wiki details the development roadmap for Camelot. You can check
 
 ### TODO
 
-- Create debian package [#214](https://github.com/socialcopsdev/camelot/issues/214)
+- Automatically detect between lattice/stream [#211](https://github.com/socialcopsdev/camelot/issues/211)
 - Make PDFHandler more efficient [#106](https://github.com/socialcopsdev/camelot/issues/106)
 - Page splitting is slow for some PDFs [#79](https://github.com/socialcopsdev/camelot/issues/79)
 - Image processing/table detection bugs
